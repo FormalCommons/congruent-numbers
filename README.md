@@ -12,6 +12,7 @@ from people outside the project are not worked on by the agents.
 
 ```sh
 lake exe cache get
+lake cache get --package=TauCeti
 lake build --wfail
 ```
 
